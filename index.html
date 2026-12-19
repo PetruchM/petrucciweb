@@ -1,146 +1,187 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Petrucci Web</title>
-    <link rel="icon" href="images/Petrucci_favicon.svg" type="image/x-icon">
+    <link rel="icon" href="images/Petrucci_favicon.svg" type="image/x-icon" />
 
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/uvod.css">
-    <link rel="stylesheet" href="css/citaty.css">
-</head>
-<body>
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/uvod.css" />
+    <link rel="stylesheet" href="css/citaty.css" />
+    <link rel="stylesheet" href="css/flaska.css" />
+  </head>
+  <body>
     <header>
-        <div class="left-header">
-            <a href="index.html">
-                <img class="logo-header" src="images/logo-bila.svg" alt="logo-header">
-            </a>
-        </div>
-        <!--desktop menu-->  
-        <div class="right-header">
-            <button class="button-header">
-                <a href="index.html" class="button-header-a">Úvod</a>
-            </button>
-            <button class="button-header">
-                <a href="nase-vino.html" class="button-header-a">Naše víno</a>
-            </button>
-            <button class="button-header">
-                <a href="o-nas.html" class="button-header-a">O nás</a>
-            </button>
-            <button class="button-header">
-                <a href="zdislava.html" class="button-header-a">Zdislava</a>
-            </button>
-            <button class="button-header">
-                <a href="kontakt.html" class="button-header-a">Kontakt</a>
-            </button>
-        </div>
+      <div class="left-header">
+        <a href="index.html">
+          <img
+            class="logo-header"
+            src="images/logo-bila.svg"
+            alt="logo-header"
+          />
+        </a>
+      </div>
+      <!--desktop menu-->
+      <div class="right-header">
+        <button class="button-header">
+          <a href="index.html" class="button-header-a">Úvod</a>
+        </button>
+        <button class="button-header">
+          <a href="nase-vino.html" class="button-header-a">Naše víno</a>
+        </button>
+        <button class="button-header">
+          <a href="o-nas.html" class="button-header-a">O nás</a>
+        </button>
+        <button class="button-header">
+          <a href="zdislava.html" class="button-header-a">Zdislava</a>
+        </button>
+        <button class="button-header">
+          <a href="kontakt.html" class="button-header-a">Kontakt</a>
+        </button>
+      </div>
 
-        <!--mobile menu-->
-        <div id="hamburger" onclick="toggleMenu()">☰</div>
-
+      <!--mobile menu-->
+      <div id="hamburger" onclick="toggleMenu()">☰</div>
     </header>
-        <!--mobile menu content-->
+    <!--mobile menu content-->
     <div class="menu" id="menu">
-        <div id="menu-buttons">
-            <button class="button-header">
-                <a href="index.html" class="button-header-a">Úvod</a>
-            </button>
-            <button class="button-header">
-                <a href="nase-vino.html" class="button-header-a">Naše víno</a>
-            </button>
-            <button class="button-header">
-                <a href="o-nas.html" class="button-header-a">O nás</a>
-            </button>
-            <button class="button-header">
-                <a href="zdislava.html" class="button-header-a">Zdislava</a>
-            </button>
-            <button class="button-header">
-                <a href="kontakt.html" class="button-header-a">Kontakt</a>
-            </button>
-        </div>
+      <div id="menu-buttons">
+        <button class="button-header">
+          <a href="index.html" class="button-header-a">Úvod</a>
+        </button>
+        <button class="button-header">
+          <a href="nase-vino.html" class="button-header-a">Naše víno</a>
+        </button>
+        <button class="button-header">
+          <a href="o-nas.html" class="button-header-a">O nás</a>
+        </button>
+        <button class="button-header">
+          <a href="zdislava.html" class="button-header-a">Zdislava</a>
+        </button>
+        <button class="button-header">
+          <a href="kontakt.html" class="button-header-a">Kontakt</a>
+        </button>
+      </div>
     </div>
-    
+
     <!--uvod-->
     <section id="intro-screen">
-        <div id="intro-background">
-            <img src="images/rybiz.png" alt="rybiz" id="background-image">
-            <img src="images/flaska_vina6.png" alt="flaška vína" id="bottle-image">
-            <div id="intro-headings">
-                <p id="intro-title2">Vigneta</p> 
-                <p id="intro-title1">Pet&nbsp;rucci</p>
-                <p id="intro-title3">Fratelli</p>
-            </div>
+      <div id="intro-background">
+        <img src="images/rybiz.png" alt="rybiz" id="background-image" />
+        <img
+          src="images/flaska_vina6.png"
+          alt="flaška vína"
+          id="bottle-image"
+        />
+        <div id="intro-headings">
+          <p id="intro-title2">Vigneta</p>
+          <p id="intro-title1">Pet&nbsp;rucci</p>
+          <p id="intro-title3">Fratelli</p>
         </div>
-        <div id="scroll-hint" aria-hidden="true">
-        </div>
+      </div>
+      <div id="scroll-hint" aria-hidden="true"></div>
     </section>
 
     <section id="intro-upoutavka">
-        <div id="intro-upoutavka-image-container">
-            <img src="images/zdislava_chata.jpg" alt="Chalupa ve Zdislavě" id="intro-upoutavka-image">
+      <div id="intro-upoutavka-image-container">
+        <img
+          src="images/zdislava_chata.jpg"
+          alt="Chalupa ve Zdislavě"
+          id="intro-upoutavka-image"
+        />
+      </div>
+      <div id="intro-upoutavka-text-container">
+        <!-- <img src="images/pozadiprouzky.png" id="upoutavka-pozadi-prouzky"> -->
+        <h2 id="upoutavka-title">Petrucci</h2>
+        <div id="upoutavka-text-container">
+          <p id="upoutavka-text">
+            Naše vinařství s dlouholetou, čtyřroční tradicí se specializuje na
+            výrobu těch nejlepších rybízových vín pod sluncem. Již celá jedna
+            generace vinařů zde zdokonaluje chuť vína z rybízových plodů, jen
+            500 kilometrů od moravských plání. V místě, kde mezi šuměním
+            rybízových keřů, zpěvem ptáků a tichým bzučením plašičů na krtky
+            vzniká víno, jaké svět ještě nespatřil.
+          </p>
         </div>
-        <div id="intro-upoutavka-text-container">
-            <!-- <img src="images/pozadiprouzky.png" id="upoutavka-pozadi-prouzky"> -->
-            <h2 id="upoutavka-title">Petrucci</h2>
-            <div id="upoutavka-text-container">
-                <p id="upoutavka-text">
-                    Naše vinařství s dlouholetou, tříroční tradicí se specializuje na výrobu těch nejlepších rybízových vín pod sluncem. Již celá jedna generace vinařů zde zdokonaluje chuť vína z rybízových plodů, jen 500 kilometrů od moravských plání. V místě, kde mezi šuměním rybízových keřů, zpěvem ptáků a tichým bzučením plašičů na krtky vzniká víno, jaké svět ještě nespatřil.
-                </p>
-            </div>
+      </div>
+    </section>
+
+    <section id="flaska-sekce">
+      <div id="flaska-obal">
+        <img src="images/flaska_zahrada.jpg" alt="Láhev vína Petrucci Laverano na zahradním stole" id="flaska-obrazek" loading="lazy" />
+      </div>
+      <div id="flaska-text">
+        <p id="flaska-podnadpis">Vino di ribez</p>
+        <h2 id="flaska-nadpis">Laverano</h2>
+        <p id="flaska-popis">
+          Delikátní rybízové víno z naší zahrady. Dělané z vybraných bobulí černého a červeného rybízu. Kvašeno dlouhé měsíce v sklepích. Každá láhev zapečetěná červeným voskem a naplněná s láskou.
+        </p>
+        <div id="flaska-etiketa">
+          <p class="etiketa-rocnik">Ročník 2025</p>
+          <hr class="etiketa-linka" />
+          <p class="etiketa-oblast">Kalicí oblast Zdislava</p>
+          <hr class="etiketa-linka" />
+          <p class="etiketa-slozeni">Složení: voda, cukr, rybíz.</p>
+          <p class="etiketa-alk">15 – 72 % alk. obj.</p>
+          <p class="etiketa-upozorneni">Určeno k degustaci nikoli konzumaci</p>
         </div>
+        <p id="flaska-podpis">Dai fratelli Petrucci dal 2022</p>
+      </div>
     </section>
 
     <section class="carousel-container">
-        <button class="carousel-btn prev-btn">&#10094;</button>
-        <button class="carousel-btn next-btn">&#10095;</button>
+      <button class="carousel-btn prev-btn">&#10094;</button>
+      <button class="carousel-btn next-btn">&#10095;</button>
 
-        <div class="carousel-track-wrapper">
-            <div class="carousel-track">
-                
-                <div class="carousel-card">
-                    <p class="quote-it">"C'è verità nel vino, ma c'è anche l'alcol."</p>
-                    <hr class="separator">
-                    <p class="quote-cz">Ve víně je pravda ale taky alkohol.</p>
-                </div>
+      <div class="carousel-track-wrapper">
+        <div class="carousel-track">
+          <div class="carousel-card">
+            <p class="quote-it">"C'è verità nel vino, ma c'è anche l'alcol."</p>
+            <hr class="separator" />
+            <p class="quote-cz">Ve víně je pravda ale taky alkohol.</p>
+          </div>
 
-                <div class="carousel-card">
-                    <p class="quote-it">"Chi smette di bere vino è perduto."</p>
-                    <hr class="separator">
-                    <p class="quote-cz">Kdo přestane pít víno, je ztracen.</p>
-                </div>
+          <div class="carousel-card">
+            <p class="quote-it">"Chi smette di bere vino è perduto."</p>
+            <hr class="separator" />
+            <p class="quote-cz">Kdo přestane pít víno, je ztracen.</p>
+          </div>
 
-                <div class="carousel-card">
-                    <p class="quote-it">"Chi non beve con noi, beve contro di noi."</p>
-                    <hr class="separator">
-                    <p class="quote-cz">Kdo nepije s námi, pije proti nám.</p>
-                </div>
+          <div class="carousel-card">
+            <p class="quote-it">"Chi non beve con noi, beve contro di noi."</p>
+            <hr class="separator" />
+            <p class="quote-cz">Kdo nepije s námi, pije proti nám.</p>
+          </div>
 
-                <div class="carousel-card">
-                    <p class="quote-it">"Dolce far niente."</p>
-                    <hr class="separator">
-                    <p class="quote-cz">Sladké nicnedělání.</p>
-                </div>
+          <div class="carousel-card">
+            <p class="quote-it">"Dolce far niente."</p>
+            <hr class="separator" />
+            <p class="quote-cz">Sladké nicnedělání.</p>
+          </div>
 
-                <div class="carousel-card">
-                    <p class="quote-it">"Anni, amori e bicchieri di vino, non si contano mai."</p>
-                    <hr class="separator">
-                    <p class="quote-cz">Roky, lásky a sklenice vína, ty se nikdy nesmí počítat.</p>
-                </div>
-
-            </div>
+          <div class="carousel-card">
+            <p class="quote-it">
+              "Anni, amori e bicchieri di vino, non si contano mai."
+            </p>
+            <hr class="separator" />
+            <p class="quote-cz">
+              Roky, lásky a sklenice vína, ty se nikdy nesmí počítat.
+            </p>
+          </div>
         </div>
-        <div class="carousel-dots">
-            <button class="dot active"></button>
-            <button class="dot"></button>
-            <button class="dot"></button>
-            <button class="dot"></button>
-            <button class="dot"></button>
-        </div>
+      </div>
+      <div class="carousel-dots">
+        <button class="dot active"></button>
+        <button class="dot"></button>
+        <button class="dot"></button>
+        <button class="dot"></button>
+        <button class="dot"></button>
+      </div>
     </section>
     <script src="javascript/menu.header.js"></script>
     <script src="javascript/scroll-header.js"></script>
     <script src="javascript/citaty.js"></script>
-</body>
+  </body>
 </html>
