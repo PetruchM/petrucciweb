@@ -86,13 +86,6 @@
   line-height: 1.6;
 }
 
-#flaska-podpis {
-  margin: 0;
-  font-size: 1.2rem;
-  font-style: italic;
-  color: #B8860B;
-}
-
 /* Blok jako zadní etiketa */
 #flaska-etiketa {
   margin: 1.8rem 0;
