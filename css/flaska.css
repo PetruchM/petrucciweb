@@ -36,10 +36,10 @@
   height: min(75vh, 620px);
   width: auto;
   display: block;
-  border-radius: 6px;
-  border: 1px solid #B8860B;
-  outline: 8px solid rgba(251, 247, 240, 0.06);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+  box-sizing: border-box;
+  padding: 10px;
+  background-color: var(--nase-cervena);
+  border: 5px solid #B8860B;
 }
 
 @keyframes flaska-zare {
