@@ -172,15 +172,26 @@ html {
     font-size: clamp(6.5rem, 22vw, 20rem);
   }
   #bottle-image {
-    width: clamp(10px, 11vw, 300px);
+    width: clamp(10px, 20vw, 300px);
     height: auto;
+  }
+  #intro-headings {
+    transform: translateY(-60vw);
+  }
+  .intro-mezera {
+    display: none;
+  }
+
+  #intro-title2,
+  #intro-title3 {
+    display: none;
   }
   #intro-title2, #intro-title3 {
     font-size: clamp(1.5rem, 4vw, 3rem);
   }
   #background-image {
     height: auto;
-    width: clamp(30px, 28vw, 800px);
+    width: clamp(30px, 50vw, 800px);
   }
 
   /* Upoutávka: fotka nahoře, pod ní nadpis a text */
