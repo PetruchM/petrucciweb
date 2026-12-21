@@ -1,15 +1,15 @@
 
 const images = [
-    "images/fratelli1.jpg",
-    "images/fratelli2.jpg",
-    "images/fratelli3.jpg",
-    "images/fratelli4.jpg",
-    "images/fratelli5.jpg",
-    "images/fratelli6.jpg",
-    "images/fratelli7.jpg",
-    "images/fratelli8.jpg",
-    "images/fratelli9.jpg",
-    "images/fratelli10.jpg"
+    "images/fratelli1.webp",
+    "images/fratelli2.webp",
+    "images/fratelli3.webp",
+    "images/fratelli4.webp",
+    "images/fratelli5.webp",
+    "images/fratelli6.webp",
+    "images/fratelli7.webp",
+    "images/fratelli8.webp",
+    "images/fratelli9.webp",
+    "images/fratelli10.webp"
 ]; // sem dej názvy nebo cesty k obrázkům
 let index = 0;
 

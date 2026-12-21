@@ -1,6 +1,29 @@
-#intro-screen {
-  height: 94vh;
+html {
+  scroll-behavior: smooth;
 }
+
+#intro-screen {
+  height: 100vh;
+  position: relative;
+  cursor: pointer;
+}
+
+#scroll-hint {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 14vh;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0) 100%);
+  animation: scroll-glow 3s ease-in-out infinite;
+}
+
+@keyframes scroll-glow {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 1; }
+}
+
 
 #intro-background {
   height: 100%;
@@ -158,5 +181,80 @@
   #background-image {
     height: auto;
     width: clamp(30px, 28vw, 800px);
+  }
+
+  /* Upoutávka: fotka nahoře, pod ní nadpis a text */
+  #intro-upoutavka {
+    height: auto;
+    flex-direction: column;
+    background-color: #fbf7f0;
+  }
+
+  #intro-upoutavka-image-container {
+    width: 100%;
+    height: 42vh;
+    min-height: 240px;
+  }
+
+  #intro-upoutavka-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 60%;
+  }
+
+  #intro-upoutavka-image-container::after {
+    top: auto;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 45%;
+    background: linear-gradient(to bottom, rgba(251, 247, 240, 0), #fbf7f0);
+  }
+
+  #intro-upoutavka-text-container {
+    width: 100%;
+    height: auto;
+    padding: 0 8% 3rem;
+    box-sizing: border-box;
+    margin-top: -3.5rem;
+  }
+
+  #upoutavka-title {
+    font-size: clamp(4.5rem, 24vw, 7rem);
+    margin: 0;
+    line-height: 1;
+    text-align: center;
+  }
+
+  #upoutavka-title::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 2px;
+    margin: 0.4rem auto 0;
+    background: #B8860B;
+  }
+
+  #upoutavka-text-container {
+    width: 100%;
+    margin-top: 1.5rem;
+  }
+
+  #upoutavka-text {
+    position: static;
+    font-family: "yrsa", serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #2b2b2b;
+    text-align: center;
+    hyphens: auto;
+  }
+
+  #upoutavka-text::first-letter {
+    font-size: 1.15em;
+    color: var(--nase-cervena);
   }
 }

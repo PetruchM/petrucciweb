@@ -1,0 +1,155 @@
+/* Sekce s lahví */
+#flaska-sekce {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(2rem, 8vw, 8rem);
+  padding: 6rem 8% 5rem;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 30% 50%, rgba(184, 134, 11, 0.18) 0%, rgba(184, 134, 11, 0) 60%),
+    var(--nase-cervena);
+}
+
+#flaska-obal {
+  position: relative;
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+#flaska-obal::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150%;
+  height: 80%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(ellipse, rgba(243, 217, 139, 0.35) 0%, rgba(243, 217, 139, 0) 65%);
+  animation: flaska-zare 5s ease-in-out infinite;
+}
+
+#flaska-obrazek {
+  position: relative;
+  height: min(75vh, 620px);
+  width: auto;
+  display: block;
+  border-radius: 6px;
+  border: 1px solid #B8860B;
+  outline: 8px solid rgba(251, 247, 240, 0.06);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+}
+
+@keyframes flaska-zare {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+#flaska-text {
+  max-width: 34rem;
+  color: #f3e9d2;
+  font-family: "yrsa", serif;
+}
+
+#flaska-podnadpis {
+  margin: 0;
+  font-size: 1.3rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #B8860B;
+}
+
+#flaska-nadpis {
+  margin: 0.2rem 0 0;
+  font-family: "ephesis-regular", sans-serif;
+  font-weight: 400;
+  font-size: clamp(4rem, 9vw, 7rem);
+  line-height: 1;
+  color: #B8860B;
+  text-shadow: #4b3705 0.02em 0.02em 0.01em;
+}
+
+#flaska-nadpis::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 2px;
+  margin: 0.8rem 0 1.4rem;
+  background: #B8860B;
+}
+
+#flaska-popis {
+  margin: 0 0 1.2rem;
+  font-size: 1.35rem;
+  line-height: 1.6;
+}
+
+/* Blok jako zadní etiketa */
+#flaska-etiketa {
+  margin: 1.8rem 0;
+  padding: 1.4rem 1.6rem;
+  text-align: center;
+  border: 1px solid rgba(184, 134, 11, 0.6);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+#flaska-etiketa p {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+.etiketa-rocnik {
+  font-size: 1.6rem !important;
+  letter-spacing: 0.08em;
+}
+
+.etiketa-oblast,
+.etiketa-alk {
+  font-style: italic;
+}
+
+.etiketa-linka {
+  width: 80%;
+  height: 1px;
+  margin: 0.7rem auto;
+  border: none;
+  background: linear-gradient(to right, rgba(184, 134, 11, 0), #B8860B, rgba(184, 134, 11, 0));
+}
+
+.etiketa-upozorneni {
+  margin-top: 0.9rem !important;
+  font-size: 1.1rem !important;
+  letter-spacing: 0.06em;
+  color: #B8860B;
+}
+
+@media screen and (max-width: 767px) {
+  #flaska-sekce {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 3.5rem 8% 3rem;
+    text-align: center;
+    background:
+      radial-gradient(ellipse at 50% 28%, rgba(184, 134, 11, 0.2) 0%, rgba(184, 134, 11, 0) 60%),
+      var(--nase-cervena);
+  }
+
+  #flaska-obrazek {
+    height: auto;
+    width: 78vw;
+    max-height: 70vh;
+    object-fit: cover;
+  }
+
+  #flaska-nadpis::after {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #flaska-popis {
+    font-size: 1.2rem;
+  }
+}

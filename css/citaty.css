@@ -3,7 +3,7 @@
   width: 80%;
   /* max-width: 600px; */
   margin: 40px auto;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "yrsa", serif;
 }
 
 .carousel-track-wrapper {
@@ -27,7 +27,7 @@
 
 /* Stylování textů */
 .quote-it {
-  font-size: 1.6rem;
+  font-size: 1.9rem;
   font-style: italic;
   color: #222;
   margin: 0;
@@ -42,7 +42,7 @@
 }
 
 .quote-cz {
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   color: #666;
   margin: 0;
 }
