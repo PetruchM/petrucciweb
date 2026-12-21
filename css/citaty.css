@@ -8,9 +8,10 @@
 
 .carousel-track-wrapper {
   overflow: hidden;
-  border-radius: 12px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  background-color: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #B8860B;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  background-color: #fbf7f0;
 }
 
 .carousel-track {
@@ -21,29 +22,40 @@
 .carousel-card {
   min-width: 100%;
   box-sizing: border-box;
-  padding: 30px 40px 30px 40px;
+  padding: 40px 60px 36px;
   text-align: center;
+  position: relative;
+}
+
+.carousel-card::before {
+  content: "\201C";
+  display: block;
+  height: 2.2rem;
+  font-family: "yrsa", serif;
+  font-size: 5rem;
+  line-height: 1;
+  color: #B8860B;
 }
 
 /* Stylování textů */
 .quote-it {
   font-size: 1.9rem;
   font-style: italic;
-  color: #222;
+  color: var(--nase-cervena);
   margin: 0;
 }
 
 .separator {
   width: 50px;
   height: 2px;
-  background-color: var(--nase-cervena);
+  background-color: #B8860B;
   border: none;
   margin: 20px auto;
 }
 
 .quote-cz {
   font-size: 1.4rem;
-  color: #666;
+  color: #5a4a3a;
   margin: 0;
 }
 
@@ -52,9 +64,9 @@
   position: absolute;
   top: 45%;
   transform: translateY(-50%);
-  background-color: rgba(0, 0, 0, 0.3);
-  color: white;
-  border: none;
+  background-color: var(--nase-cervena);
+  color: #B8860B;
+  border: 1px solid #B8860B;
   width: 40px;
   height: 40px;
   border-radius: 50%;
@@ -68,7 +80,8 @@
 }
 
 .carousel-btn:hover {
-  background-color: rgba(0, 0, 0, 0.7);
+  background-color: #B8860B;
+  color: var(--nase-cervena);
 }
 
 .prev-btn { left: -20px; }
@@ -85,7 +98,7 @@
 .dot {
   width: 12px;
   height: 12px;
-  background-color: #ccc;
+  background-color: rgba(243, 233, 210, 0.3);
   border-radius: 50%;
   border: none;
   cursor: pointer;
@@ -93,7 +106,7 @@
 }
 
 .dot.active {
-  background-color: #e63946;
+  background-color: #B8860B;
   transform: scale(1.2);
 }
 
@@ -101,5 +114,5 @@
 @media (max-width: 500px) {
   .prev-btn { left: 5px; }
   .next-btn { right: 5px; }
-  .carousel-card { padding: 40px 30px; }
+  .carousel-card { padding: 36px 26px 30px; }
 }
