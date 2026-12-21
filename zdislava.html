@@ -43,45 +43,27 @@
         </a>
       </div>
       <!--desktop menu-->
-      <div class="right-header">
-        <button class="button-header">
-          <a href="index.html" class="button-header-a">Úvod</a>
-        </button>
-        <button class="button-header">
-          <a href="nase-vino.html" class="button-header-a">Naše víno</a>
-        </button>
-        <button class="button-header">
-          <a href="o-nas.html" class="button-header-a">O nás</a>
-        </button>
-        <button class="button-header">
-          <a href="zdislava.html" class="button-header-a">Zdislava</a>
-        </button>
-        <button class="button-header">
-          <a href="kontakt.html" class="button-header-a">Kontakt</a>
-        </button>
-      </div>
+      <nav class="right-header" aria-label="Hlavní menu">
+        <a href="index.html#intro-upoutavka" class="button-header-a">Úvod</a>
+        <a href="nase-vino.html" class="button-header-a">Naše víno</a>
+        <a href="o-nas.html" class="button-header-a">O nás</a>
+        <a href="zdislava.html" class="button-header-a">Zdislava</a>
+        <a href="kontakt.html" class="button-header-a">Kontakt</a>
+      </nav>
 
       <!--mobile menu-->
-      <div id="hamburger" onclick="toggleMenu()">☰</div>
+      <button id="hamburger" type="button" aria-label="Menu" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
     </header>
     <!--mobile menu content-->
     <div class="menu" id="menu">
       <div id="menu-buttons">
-        <button class="button-header">
-          <a href="index.html" class="button-header-a">Úvod</a>
-        </button>
-        <button class="button-header">
-          <a href="nase-vino.html" class="button-header-a">Naše víno</a>
-        </button>
-        <button class="button-header">
-          <a href="o-nas.html" class="button-header-a">O nás</a>
-        </button>
-        <button class="button-header">
-          <a href="zdislava.html" class="button-header-a">Zdislava</a>
-        </button>
-        <button class="button-header">
-          <a href="kontakt.html" class="button-header-a">Kontakt</a>
-        </button>
+        <a href="index.html#intro-upoutavka" class="button-header-a">Úvod</a>
+        <a href="nase-vino.html" class="button-header-a">Naše víno</a>
+        <a href="o-nas.html" class="button-header-a">O nás</a>
+        <a href="zdislava.html" class="button-header-a">Zdislava</a>
+        <a href="kontakt.html" class="button-header-a">Kontakt</a>
       </div>
     </div>
     <main class="prazdna-stranka">

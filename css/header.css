@@ -42,46 +42,31 @@ header.visible {
 .right-header {
     display: flex;
     align-items: center;
-    gap: 2rem;
-}
-
-.button-header {
-    background: none;
-    border: none;
-    padding: 0;
-    cursor: pointer;
+    gap: 0.4rem;
 }
 
 .button-header-a {
-    position: relative;
-    color: #B8860B;
-    font-family: "yrsa", sans-serif;
-    font-size: 22px;
-    letter-spacing: 0.06em;
+    color: #f3e9d2;
+    font-family: "yrsa", serif;
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
     text-decoration: none;
-    padding: 4px 0;
-    transition: color 0.2s;
-}
-
-.button-header-a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    height: 1px;
-    background: #f3d98b;
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.25s ease;
+    padding: 8px 18px 6px;
+    border: 1px solid transparent;
+    transition: color 0.25s, border-color 0.25s, background-color 0.25s;
 }
 
 .button-header-a:hover {
-    color: #f3d98b;
+    color: #fff;
+    border-color: rgba(184, 134, 11, 0.7);
+    background-color: rgba(184, 134, 11, 0.14);
 }
 
-.button-header-a:hover::after {
-    transform: scaleX(1);
+.button-header-a.aktivni {
+    color: #B8860B;
+    border-color: #B8860B;
 }
 
 .logo-header {
@@ -90,16 +75,40 @@ header.visible {
 }
 
 #hamburger {
-    display: none
-    }
+    display: none;
+    position: relative;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    background: none;
+    border: 1px solid rgba(184, 134, 11, 0.7);
+    cursor: pointer;
+}
+
+#hamburger span {
+    position: absolute;
+    left: 11px;
+    width: 20px;
+    height: 2px;
+    background: #B8860B;
+    transition: transform 0.3s, opacity 0.2s, top 0.3s;
+}
+
+#hamburger span:nth-child(1) { top: 14px; }
+#hamburger span:nth-child(2) { top: 21px; }
+#hamburger span:nth-child(3) { top: 28px; }
+
+body:has(#menu.show) #hamburger span:nth-child(1) { top: 21px; transform: rotate(45deg); }
+body:has(#menu.show) #hamburger span:nth-child(2) { opacity: 0; }
+body:has(#menu.show) #hamburger span:nth-child(3) { top: 21px; transform: rotate(-45deg); }
+
 .menu {
     display: none;
 }
 
-
 @media screen and (max-width: 767px) {
     header {
-        --header-h: 56px;
+        --header-h: 60px;
         padding: 0 1rem;
     }
 
@@ -108,44 +117,57 @@ header.visible {
     }
 
     .logo-header {
-        height: 34px;
+        height: 36px;
     }
 
     #hamburger {
         display: block;
-        cursor: pointer;
-        color: #B8860B;
-        font-size: 26px;
+    }
+
+    .menu {
+        display: block;
+        position: fixed;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        z-index: 9;
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-12px);
+        transition: opacity 0.3s, transform 0.3s, visibility 0s linear 0.3s;
     }
 
     .menu.show {
-        display: flex;
-        flex-direction: column;
-        z-index: 9;
-        position: fixed;
-        top: 56px;
-        right: 0;
-        width: 100vw;
-    }
-    .menu {
-        align-items: flex-end;
-    }
-    #menu-buttons {
-        width: 45%;
-        align-self: flex-end;
-        background-color: rgba(83, 15, 15, 0.95);
-        border-bottom: 1px solid #B8860B;
-        border-bottom-left-radius: 15px;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
-    }
-    #menu-buttons .button-header {
-        display: block;
-        width: 100%;
-        padding: 12px 8px;
-        text-align: center;
+        visibility: visible;
+        opacity: 1;
+        transform: translateY(0);
+        transition: opacity 0.3s, transform 0.3s, visibility 0s;
     }
 
-    .button-header-a {
-        font-size: 19px;
+    #menu-buttons {
+        display: flex;
+        flex-direction: column;
+        padding: 0.5rem 8% 1.2rem;
+        background-color: rgba(83, 15, 15, 0.97);
+        border-bottom: 1px solid #B8860B;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+    }
+
+    #menu-buttons .button-header-a {
+        display: block;
+        padding: 16px 0 12px;
+        font-size: 24px;
+        text-align: center;
+        border: none;
+        border-bottom: 1px solid rgba(184, 134, 11, 0.3);
+    }
+
+    #menu-buttons .button-header-a:last-child {
+        border-bottom: none;
+    }
+
+    #menu-buttons .button-header-a:hover,
+    #menu-buttons .button-header-a.aktivni {
+        background-color: rgba(184, 134, 11, 0.12);
     }
 }

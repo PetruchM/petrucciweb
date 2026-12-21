@@ -79,6 +79,7 @@ html {
 
 /* Sekce upoutavky chata + text  */
 #intro-upoutavka {
+  scroll-margin-top: 64px;
   height: clamp(520px, 78vh, 760px);
   background-color: #fbf7f0;
   display: flex;
