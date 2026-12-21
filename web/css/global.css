@@ -8,9 +8,11 @@ body{
 @font-face {
     font-family: "ephesis-regular";
     src: url("../fonts/Ephesis-Regular.ttf") format("truetype");
+    font-display: block;
 }
 
 @font-face {
     font-family: "yrsa";
     src: url("../fonts/Yrsa-VariableFont_wght.ttf") format("truetype");
+    font-display: block;
 }

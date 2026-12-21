@@ -1,6 +1,6 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "petrucci-web", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "5500"], "port": 5500 }
+    { "name": "petrucci-web", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "5500", "--directory", "web"], "port": 5500 }
   ]
 }

@@ -30,6 +30,16 @@ html {
   display: flex;
   justify-content: center;
   align-items: center;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  /* pojistka: intro se ukáže i bez JavaScriptu nebo na velmi pomalém připojení */
+  animation: intro-pojistka 0s 4s forwards;
+}
+#intro-background.nacteno {
+  opacity: 1;
+}
+@keyframes intro-pojistka {
+  to { opacity: 1; }
 }
 #background-image {
   height: 57%;
