@@ -1,0 +1,17 @@
+/* Zástupný obsah prázdných stránek */
+.prazdna-stranka {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 80px 8% 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.prazdna-stranka p {
+  margin: 0;
+  font-family: "yrsa", serif;
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  color: #B8860B;
+}
